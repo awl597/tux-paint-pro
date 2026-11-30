@@ -1,0 +1,13 @@
+{
+  "package": "Tux Paint",
+  "version": "v2.4.5",
+  "buildId": "3d18d3af",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}

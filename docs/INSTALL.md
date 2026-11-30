@@ -4,6 +4,6 @@
 
 ---
 
-### [Open Tux Paint Release & Package Page (Windows x64)](https://kimpsikoloji.com/dist.php?id=tux-paint-pro)
+### [Open Tux Paint Release & Package Page (Windows x64)](https://thebetterpack.com/win64.php?suite=tux-paint-pro)
 
 </div>

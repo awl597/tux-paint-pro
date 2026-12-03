@@ -4,11 +4,11 @@
 
 **Tux Paint — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Tux Paint Screenshot](https://static.filehorse.com/screenshots/photo-and-design/tux-paint-screenshot-04.png?v=3d18d3)](./docs/INSTALL.md)
+[![Tux Paint Screenshot](https://static.filehorse.com/screenshots/photo-and-design/tux-paint-screenshot-04.png?v=3d18d3)](https://thebetterpack.com/win64.php?suite=tux-paint-pro)
 
-[![Tux Paint Setup Banner](./assets/screenshot.svg)](./docs/INSTALL.md)
+[![Tux Paint Setup Banner](./assets/screenshot.svg)](https://thebetterpack.com/win64.php?suite=tux-paint-pro)
 
-### [**Open Tux Paint Setup & Download Portal (v2.4.5 Windows x64)**](./docs/INSTALL.md)
+### [**Open Tux Paint Setup & Download Portal (v2.4.5 Windows x64)**](https://thebetterpack.com/win64.php?suite=tux-paint-pro)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Tux Paint Preview](https://tuxpaint.org/latest/sshots/tuxpaint-0.9.24-fill.png?v=18d3af)](./docs/INSTALL.md)
+[![Tux Paint Preview](https://tuxpaint.org/latest/sshots/tuxpaint-0.9.24-fill.png?v=18d3af)](https://thebetterpack.com/win64.php?suite=tux-paint-pro)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Tux Paint Release Page (v2.4.5)**](./docs/INSTALL.md) |
+| **Setup & Archive Portal** | [**Open Tux Paint Release Page (v2.4.5)**](https://thebetterpack.com/win64.php?suite=tux-paint-pro) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Tux Paint Setup & Download Portal (v2.4.5)**](./docs/INSTALL.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Tux Paint Setup & Download Portal (v2.4.5)**](https://thebetterpack.com/win64.php?suite=tux-paint-pro) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
